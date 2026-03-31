@@ -1,1 +1,2 @@
 # Learning Data Engineering
+Learning from [DataExpert-io](https://github.com/DataExpert-io/data-engineer-handbook/tree/main/intermediate-bootcamp) and [anshlambagit](https://github.com/anshlambagit/Data_Engineer_Roadmap)
